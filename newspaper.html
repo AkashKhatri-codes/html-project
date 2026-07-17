@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Chronicle - Premium daily news, expert opinions, science breakthroughs, and cultural insights.">
+    <title>The Daily Chronicle | Truth & Integrity</title>
+    <link rel="stylesheet" href="newspaper.css">
+</head>
+<body>
+    <div class="paper-container">
+        <!-- Paper Header -->
+        <header class="paper-header">
+            <div class="header-meta-top">
+                <div class="weather-widget">
+                    <span>London:</span> 18°C Sunny
+                </div>
+                <div>ESTD. 1884</div>
+                <div class="market-ticker">
+                    <span>NASDAQ:</span> +1.4% | <span>FTSE 100:</span> -0.2%
+                </div>
+            </div>
+            
+            <h1 class="paper-title">The Daily <span>Chronicle</span></h1>
+            
+            <div class="header-meta-bottom">
+                <div>No. 48,921</div>
+                <div>Wednesday, July 15, 2026</div>
+                <div class="issue-info">$3.00 Nationwide</div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="paper-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="#world">World</a></li>
+                <li><a href="#opinion">Opinion</a></li>
+                <li><a href="#tech">Science & Tech</a></li>
+                <li><a href="#business">Business</a></li>
+                <li><a href="#culture">Culture</a></li>
+                <li><a href="#sports">Sports</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Layout Grid -->
+        <main class="news-grid">
+            <!-- Left/Main Column -->
+            <section class="news-column main-stories" id="world">
+                <article class="article lead-story">
+                    <span class="article-category">World News</span>
+                    <a href="#" class="article-title">Smart Cities of the Future: Integrating Nature and Artificial Intelligence</a>
+                    <div class="article-meta">
+                        By <span class="author">Dr. Clara Vance</span> | <span>5 Min Read</span>
+                    </div>
+                    <div class="article-image-container">
+                        <img src="hero_news.png" alt="Futuristic eco-friendly metropolis with solar energy grids and vertical gardens" class="article-image">
+                    </div>
+                    <p class="article-summary">
+                        As urban populations continue to expand rapidly, metropolitan centers around the globe are undergoing a structural renaissance. The integration of advanced machine learning algorithms with architectural biophilic designs is giving rise to self-sustaining green habitats. These next-generation smart cities automatically manage carbon emissions, energy distribution, and waste disposal systems, paving the way for a carbon-neutral industrial future.
+                    </p>
+                </article>
+
+                <article class="article sub-story">
+                    <span class="article-category">Business</span>
+                    <a href="#" class="article-title">Global Markets Reach Historic Highs Amid Tech Expansion</a>
+                    <div class="article-meta">
+                        By <span class="author">Marcus Aurel</span> | <span>3 Min Read</span>
+                    </div>
+                    <p class="article-summary">
+                        Major stock indices marked record highs today as technology firms reported better-than-expected earnings. The rapid adoption of autonomous supply chain systems has greatly reduced overhead costs, sparking investor confidence globally. Analysts suggest a steady trajectory for the next fiscal quarter.
+                    </p>
+                </article>
+            </section>
+
+            <!-- Middle/Editorial Column -->
+            <section class="news-column opinion-column" id="opinion">
+                <h2 class="sidebar-title">Opinion & Editorial</h2>
+                
+                <article class="article">
+                    <span class="article-category">Op-Ed</span>
+                    <a href="#" class="article-title">The Paradox of Digital Connectivity in a Distant World</a>
+                    <div class="article-meta">
+                        By <span class="author">Julian Sterling</span>
+                    </div>
+                    <p class="article-summary">
+                        As social interaction moves increasingly to virtual environments, we find ourselves hyper-connected yet fundamentally isolated. True community requires shared presence and tactile engagement.
+                    </p>
+                </article>
+
+                <article class="article">
+                    <span class="article-category">Editor's Pick</span>
+                    <a href="#" class="article-title">Preserving the Integrity of Written Journalism</a>
+                    <div class="article-meta">
+                        By <span class="author">Elena Rostova</span>
+                    </div>
+                    <p class="article-summary">
+                        In an age of automated text generators and instant publishing, the role of human editors, rigorous fact-checking, and ethical reporting has never been more vital to democracy.
+                    </p>
+                </article>
+            </section>
+
+            <!-- Right/Sidebar Column -->
+            <aside class="news-column sidebar-column">
+                <section class="sidebar-section">
+                    <h2 class="sidebar-title">Trending Stories</h2>
+                    <ol class="trending-list">
+                        <li class="trending-item">
+                            <span class="trending-num">01</span>
+                            <a href="#" class="trending-link">Deep Ocean Expeditions Discover Unknown Marine Ecosystems</a>
+                        </li>
+                        <li class="trending-item">
+                            <span class="trending-num">02</span>
+                            <a href="#" class="trending-link">The Shift Towards Renewable Fusion Energy Infrastructures</a>
+                        </li>
+                        <li class="trending-item">
+                            <span class="trending-num">03</span>
+                            <a href="#" class="trending-link">How Micro-habits Form the Foundation of Lifelong Learning</a>
+                        </li>
+                        <li class="trending-item">
+                            <span class="trending-num">04</span>
+                            <a href="#" class="trending-link">The Evolution of Minimalist Architecture in Urban Spaces</a>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="sidebar-section">
+                    <h2 class="sidebar-title">Newsletter Signup</h2>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+                        <p class="newsletter-text">Get daily briefs delivered directly to your inbox every morning.</p>
+                        <input type="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email Address">
+                        <button type="submit" class="newsletter-btn">Subscribe Now</button>
+                    </form>
+                </section>
+            </aside>
+        </main>
+
+        <!-- Lower Section Grid -->
+        <section class="lower-sections">
+            <div class="lower-column" id="tech">
+                <h2 class="sidebar-title">Science & Tech</h2>
+                <article class="article">
+                    <div class="article-image-container">
+                        <img src="science_tech.png" alt="Quantum computing core glowing with blue micro-components" class="article-image">
+                    </div>
+                    <a href="#" class="article-title">Quantum Computing Enters the Commercial Horizon</a>
+                    <div class="article-meta">
+                        By <span class="author">Sara Thorne</span>
+                    </div>
+                    <p class="article-summary">
+                        Researchers have successfully demonstrated stable quantum coherence at room temperature, dramatically accelerating the timeline for commercial quantum processor deployments.
+                    </p>
+                </article>
+            </div>
+
+            <div class="lower-column" id="culture">
+                <h2 class="sidebar-title">Arts & Culture</h2>
+                <article class="article">
+                    <a href="#" class="article-title">The Revival of Analog Sound in a High-Fidelity Digital Age</a>
+                    <div class="article-meta">
+                        By <span class="author">Oliver West</span>
+                    </div>
+                    <p class="article-summary">
+                        Vinyl sales continue to reach unprecedented levels as audio enthusiasts turn away from compressed streaming services to embrace warmth, physical media, and slow listening habits.
+                    </p>
+                </article>
+                <article class="article sub-story">
+                    <a href="#" class="article-title">Exhibition Celebrates Contemporary Muralist Movements</a>
+                    <p class="article-summary">
+                        A new gallery opening downtown highlights public art murals that tackle environmental change and local folklore.
+                    </p>
+                </article>
+            </div>
+
+            <div class="lower-column" id="sports">
+                <h2 class="sidebar-title">Sports & Recreation</h2>
+                <article class="article">
+                    <a href="#" class="article-title">A Remarkable Victory: Team Underdogs Capture World Cup</a>
+                    <div class="article-meta">
+                        By <span class="author">Leo Vance</span>
+                    </div>
+                    <p class="article-summary">
+                        Against all statistical calculations, the underdog national team clinched the championship title in a thrilling penalty shootout, inspiring fans around the globe.
+                    </p>
+                </article>
+                <article class="article sub-story">
+                    <a href="#" class="article-title">Rise of Extreme Wilderness Trail Running Marathons</a>
+                    <p class="article-summary">
+                        Athletes test their mental and physical thresholds in rugged mountains across high-altitude paths.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="paper-footer">
+            <ul class="footer-nav">
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Support</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Advertising Details</a></li>
+            </ul>
+            <div class="footer-copyright">
+                &copy; 2026 The Daily Chronicle Publishing Group. All Rights Reserved.
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
